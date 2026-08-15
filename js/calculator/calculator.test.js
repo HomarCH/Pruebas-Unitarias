@@ -24,6 +24,10 @@ test('divide 20 / 4 to equal 5', () =>{
   expect(calculator.divide(20, 4)).toBe(5);
 });
 
+test('divide 20 / 0 to equal error', () =>{
+  expect(calculator.divide(20, 0)).toBe(20/0);
+});
+
 test('multiply 3 * 5 to equal 15', () =>{
   expect(calculator.multiply(3, 5)).toBe(15);
 });
